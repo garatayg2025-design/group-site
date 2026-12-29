@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хаб нашей группы</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">Группа ИС-24</div>
+      <nav class="nav">
+        <a href="#quotes">Цитатник</a>
+        <a href="#people">Одногруппники</a>
+        <a href="#game">2D-раннер</a>
+        <a href="#polls">Опросы</a>
+        <a href="#photos">Фотоархив</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Уголок для своих</h1>
+      <p>Перлы с пар, анкеты группы, 2D-раннер на перемену, голосования и общие фотки.</p>
+    </section>
+
+    <section id="quotes" class="card">
+      <h2>Цитатник пары</h2>
+      <form id="quote-form" class="quote-form">
+        <input type="text" id="quote-text" placeholder="Коронная фраза или оговорка" required>
+        <input type="text" id="quote-author" placeholder="Кто сказал (препод или имя)" required>
+        <button type="submit">Добавить</button>
+      </form>
+      <div id="quotes-list" class="stack"></div>
+    </section>
+
+    <section id="people" class="card">
+      <h2>Карточки одногруппников</h2>
+      <div id="people-grid" class="grid"></div>
+    </section>
+
+    <section id="game" class="card">
+      <h2>2D-раннер: Успей на первую пару</h2>
+      <p class="muted">Жми <strong>Пробел</strong>, <strong>↑</strong> или кликай по экрану игры (доступен двойной прыжок). Лови кофе (+50) и перепрыгивай будильники и очереди.</p>
+      <div class="game-bar">
+        <span>Дистанция: <strong id="score">0</strong></span>
+        <span>Кофе: <strong id="coffee-count">0</strong></span>
+        <span>Рекорд: <strong id="best-score">0</strong></span>
+        <button id="start-game" type="button">Старт</button>
+        <button id="sound-toggle" type="button" class="tab-btn">Звук: вкл</button>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="runner-canvas" width="900" height="280"></canvas>
+      </div>
+    </section>
+
+    <section id="polls" class="card">
+      <h2>Опросы и голосования</h2>
+      <p id="poll-question" class="poll-question"></p>
+      <div id="poll-options" class="stack"></div>
+    </section>
+
+    <section id="photos" class="card">
+      <h2>Общий фотоархив</h2>
+      <div id="album-tabs" class="tabs"></div>
+      <div id="photo-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Сделано для своей группы · 2026
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
